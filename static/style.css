@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+
+#welcome {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 129, 129, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: transform 8s ease-in-out;
+    flex-direction: column;
+}
+
+#guide {
+    border: 1px solid black;
+    border-radius: 0px 0px 10px 24px;
+    width: 600px;
+    text-shadow: black;
+    color: white/0.4;
+    padding: 10px;
+    font-size: 1, 5rem;
+    color: white;
+    opacity: 1;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+    font-style: italic;
+    margin-bottom: 20px;
+    width: 600px;
+    box-shadow: 0 24px 45px rgba(0, 0, 0, 0.9);
+    background: rgba(0, 0, 0, 0.4);
+
+}
+
+#welc {
+
+    font-size: 3rem;
+    color: white;
+    opacity: 1;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+    font-style: italic;
+    margin-bottom: 20px;
+    width: 600px;
+    text-shadow: 0 0 20px black;
+
+}
+
+#login {
+    border-radius: 24px;
+    border: none;
+    width: fit-content;
+    height: 50px;
+    color: oklch(1 0 264);
+    background-color: oklch(0.3 0 264/0.9);
+    translate: transform 0.2s ease-in-out;
+    box-shadow: 0 24px 45px rgba(0, 0, 0, 0.4);
+    margin-top: 30px;
+    padding: 10px;
+
+}
+
+#login:hover {
+    transform: scale(1.1);
+
+}
+
+#header {
+    margin: 40px 0;
+    font-size: 3rem;
+    text-shadow: 0 0 10px #e94560;
+}
+
+#bod {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+#area {
+    width: 100%;
+    min-width: 300px;
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: 1px solid #4e4e4e;
+    border-radius: 10px;
+    padding: 15px;
+    font-family: monospace;
+}
+
+#banner1 {
+    display: flex;
+    gap: 20px;
+}
+
+#button-group {
+    display: flex;
+    gap: 15px;
+}
+
+#btn,
+#clear-btn {
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#btn {
+    background: #e94560;
+    color: white;
+}
+
+#btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #e94560;
+}
+
+#clear-btn {
+    background: #555;
+    color: white;
+}
+
+#text1 {
+    margin-top: 40px;
+    background: #000;
+    color: #00ff41;
+    padding: 25px;
+    border-radius: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    white-space: pre;
+    width: auto;
+    overflow: visible;
+    border: 2px solid rgba(225, 225, 225, 0.5);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+}
+
+.hint {
+    margin-top: 20px;
+    color: #888;
+}
+
+#error-message {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px solid #ff4444;
+    color: #ff4444;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Πρόσθεσε αυτό στο style.css */
+.hidden-welcome {
+    display: none !important;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#color-section {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+#colorPicker {
+    border: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    background: none;
+}
+#download-btn{
+	width:90px;
+   height:30px;
+   border:none;
+   border-radius:24px;
+   background:linear-gradient(
+   136deg,
+     oklch(0 0 264),
+     oklch(1 0.4 264)
+   
+   );
+   color:oklch(1 0 264);
+   transition:transform 0.3s ease-in-out;
+   margin-top:20px;
+ }
+#download-btn:hover{
+transform:scale(1.1);
+}

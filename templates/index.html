@@ -1,0 +1,64 @@
+	<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css" />
+    <title>Ascii-Art-Web</title>
+</head>
+
+<body>
+
+
+    <div id="welcome">
+        <h1 id="welc">Welcome To Ascii Project</h1>
+        <h3 id="guide">In This Project You Can Input
+            Different Words And Watch Them Transform !</h3>
+        <button id="login">Press To Start</button>
+    </div>
+
+    <h1 id="header">Ascii Art Web !</h1>
+
+    <form action="/ascii-art" method="POST">
+        <div id="bod">
+            <textarea id="area" name="text" rows="5" required placeholder="Type here.."></textarea>
+
+            <div id="banner1">
+                <label><input type="radio" name="banner" value="standard" checked> Standard</label>
+                <label><input type="radio" name="banner" value="shadow"> Shadow</label>
+                <label><input type="radio" name="banner" value="thinkertoy"> Thinkertoy</label>
+            </div>
+
+            <div id="button-group">
+                <button type="submit" id="btn">Generate</button>
+                <button type="reset" id="clear-btn">Clear</button>
+                <div id="color-section">
+                    <label for="colorPicker">Select Color: </label>
+                    <input type="color" id="colorPicker" value="#00ff41"> <!-- Default το πράσινο σου -->
+                </div>
+
+            </div>
+        </div>
+    </form>
+
+    <!-- ΜΟΝΟ ΕΝΑ output-section -->
+    <div id="output-section">
+        {{if .Error}}
+        <div id="error-message">⚠️ {{.Error}}</div>
+        {{else if .Result}}
+        <pre id="text1">{{.Result}}</pre>
+         <form action="/download" method="POST">
+        <!-- Κρυφό πεδίο που περιέχει το ASCII art -->
+        <input type="hidden" name="ascii-content" value="{{.Result}}">
+        <button type="submit" id="download-btn">Download</button>
+    </form>
+        {{else}}
+        <p class="hint">Type something and press Generate!</p>
+        {{end}}
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
